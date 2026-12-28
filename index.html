@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d12">
+<title>GALAXY AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b0d12;color:#f5f6fa;min-height:100vh}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid #252833}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px}
+.logo span{color:#8b9cff}
+nav{display:flex;gap:25px}
+nav a{color:#b7bac5;text-decoration:none;font-size:14px}
+main{width:min(850px,90%);margin:90px auto 40px;text-align:center}
+.tag{display:inline-block;padding:9px 15px;border:1px solid #34394a;border-radius:30px;color:#aebaff;font-size:12px}
+h1{font-size:clamp(38px,7vw,65px);margin:25px 0 15px}
+h1 span{color:#9aa9ff}
+.subtitle{color:#a4a8b5;line-height:1.8}
+.chat{margin:45px auto 0;background:#151821;border:1px solid #303442;border-radius:18px;padding:13px;display:flex;gap:10px}
+input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:white;padding:12px;font-size:15px}
+button{border:0;border-radius:12px;padding:13px 20px;background:#8294ff;color:#101321;font-weight:bold;cursor:pointer}
+#notice{color:#aebaff;margin-top:20px}
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:55px;text-align:left}
+.tool{background:#141720;border:1px solid #292e3b;border-radius:15px;padding:22px}
+.tool h3{margin:0 0 10px}
+.tool p{color:#9da2b0;font-size:14px;line-height:1.6}
+footer{text-align:center;color:#777d8c;padding:35px;font-size:12px}
+@media(max-width:600px){
+header{padding:0 5%}
+nav{gap:12px}
+nav a{font-size:12px}
+main{margin-top:65px}
+.tools{grid-template-columns:1fr}
+.chat{flex-wrap:wrap}
+.chat button{width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">GALAXY <span>AI</span></div>
+<nav>
+<a href="#intelligence">Intelligence</a>
+<a href="#tools">Products</a>
+</nav>
+</header>
+
+<main id="intelligence">
+<div class="tag">THE NEXT GENERATION OF AI</div>
+<h1>One Universe.<br><span>Infinite Possibilities.</span></h1>
+<p class="subtitle">
+Your intelligent space for ideas, coding, productivity and business.
+Explore a smarter way to work and create.
+</p>
+
+<div class="chat">
+<input id="question" type="text" placeholder="Ask GALAXY AI anything...">
+<button onclick="sendMessage()">Get started</button>
+</div>
+<p id="notice"></p>
+
+<section class="tools" id="tools">
+<div class="tool">
+<h3>✦ GALAXY INTELLIGENCE</h3>
+<p>Your central AI assistant for questions, ideas and everyday tasks.</p>
+</div>
+<div class="tool">
+<h3>⌘ GALAXY CODE</h3>
+<p>A dedicated space for programming and software development.</p>
+</div>
+<div class="tool">
+<h3>◈ GALAXY BUSINESS</h3>
+<p>Tools designed to organize projects and business workflows.</p>
+</div>
+<div class="tool">
+<h3>⚙ GALAXY CONTROL</h3>
+<p>A central place for platform management and settings.</p>
+</div>
+</section>
+</main>
+
+<footer>© 2026 GALAXY AI. All rights reserved.</footer>
+
+<script>
+function sendMessage(){
+const question=document.getElementById("question").value.trim();
+const notice=document.getElementById("notice");
+notice.textContent=question
+?"The AI assistant will be connected in the next development stage."
+:"Please enter your question first.";
+}
+</script>
+</body>
+</html>
